@@ -62,3 +62,4 @@ Adopt event groups immediately. Name every group after the mechanic it controls 
 Clickteam Fusion 2.5 Developer is a product of Clickteam. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by either company.
 
 <!-- m:9fb28c7c87 -->
+
